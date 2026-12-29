@@ -8,6 +8,18 @@ Relationship Dynamics Analyzer is a local-first research application for explori
 
 RDA is intended to support careful review of communication patterns, **not** to diagnose people, determine guilt, or establish someone's hidden intentions. Model interpretations can be wrong; evidence and context must be checked by a human.
 
+## Demo with synthetic data
+
+Both screenshots show the same fictional conversation of 15 messages grouped into 7 episodes. Select an image to view it at full size.
+
+**Light theme**
+
+[![RDA — Light theme](docs/screenshots/01-dashboard-light.png)](docs/screenshots/01-dashboard-light.png)
+
+**Dark theme**
+
+[![RDA — Dark theme](docs/screenshots/02-dashboard-dark.png)](docs/screenshots/02-dashboard-dark.png)
+
 ## What RDA can do
 
 - **Import Telegram HTML:** process a two-person conversation, normalize messages, handle replies and track forwarded material.
