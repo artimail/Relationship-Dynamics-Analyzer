@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>RDA — локальное исследование</title><link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/static/app.css"><script defer src="/static/app.js"></script><script defer src="/static/research_review.js"></script></head>
+<body>
+<div id="lock-screen" class="lock-screen"><div class="lock-card"><img src="/favicon.svg" width="54" height="54" alt=""><p class="eyebrow">RELATIONSHIP DYNAMICS ANALYZER</p><h1>Ваше исследование.<br>На вашем компьютере.</h1><p id="lock-message">Проверяем локальный ключ запуска…</p><p class="muted small">Панель открывается через Start RDA.bat. Ключ одноразовый; содержимое переписки недоступно без авторизации.</p></div></div>
+<div id="shell" class="shell" hidden>
+<aside class="sidebar"><a class="brand" href="#overview"><img src="/favicon.svg" width="39" height="39" alt=""><span>RDA<span class="brand-sub">RELATIONSHIP RESEARCH</span></span><span class="version">1.1.2</span></a>
+<div class="workspace"><span class="workspace-icon">◈</span><div><strong>Личное исследование</strong><span id="workspace-mode">Локальное пространство</span></div></div>
+<p class="nav-label">ИССЛЕДОВАНИЕ</p><nav id="nav" aria-label="Главная навигация">
+<a href="#overview" data-page="overview"><span>◫</span>Обзор</a><a href="#episodes" data-page="episodes"><span>☷</span>Эпизоды</a><a href="#periods" data-page="periods"><span>▦</span>Периоды</a><a href="#hypotheses" data-page="hypotheses"><span>◇</span>Гипотезы</a><a href="#reports" data-page="reports"><span>▤</span>Отчёты</a>
+<a href="#research" data-page="research"><span>⇧</span>Research Export</a><p class="nav-label">УПРАВЛЕНИЕ</p><a href="#sessions" data-page="sessions"><span>◷</span>История сеансов</a><a href="#settings" data-page="settings"><span>⚙</span>Настройки</a></nav>
+<div class="sidebar-bottom"><div class="local-note"><span class="status-dot"></span><strong>Только на этом устройстве</strong><p>Без облака и внешней передачи данных.</p></div><button class="text-button" id="shutdown">Завершить работу <span>↗</span></button></div></aside>
+<div class="main-shell"><header class="topbar"><div><span class="muted">Исследование</span><span class="breadcrumb-divider">/</span><strong id="breadcrumb">Обзор</strong></div><div class="topbar-right"><button id="theme-toggle" class="theme-toggle" aria-label="Переключить тему" aria-pressed="true">☀ Светлая тема</button><span id="mode-badge" class="badge muted-badge">Синтетические данные</span><span class="top-local"><span class="status-dot"></span>Локальная сессия</span></div></header>
+<main id="main"><div id="page-header"></div><div id="coverage-banner"></div><div id="content" aria-live="polite"></div></main>
+<footer>RDA 1.1 <span>Наблюдения ≠ мотивы. Гипотезы требуют проверки.</span><span>127.0.0.1 · Локально</span></footer></div></div>
+<div id="toast" role="status" hidden></div><div id="drawer-backdrop" class="drawer-backdrop" hidden></div><aside id="drawer" class="drawer" hidden aria-label="Подробности исследования"><div class="drawer-header"><div><span class="eyebrow">МАТЕРИАЛЫ ИССЛЕДОВАНИЯ</span><h2 id="drawer-title"></h2></div><button id="drawer-close" class="icon-button" aria-label="Закрыть подробности">×</button></div><div id="drawer-content"></div></aside>
+</body></html>

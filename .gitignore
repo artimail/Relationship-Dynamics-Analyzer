@@ -1,0 +1,13 @@
+# Deny new files by default. Review and explicitly stage new source paths.
+*
+!*/
+!/.gitignore
+!/.gitattributes
+**/__pycache__/
+**/.venv/
+**/data/
+**/reports/
+**/artifacts/
+**/dist/
+**/logs/
+**/models/

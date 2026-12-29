@@ -1,0 +1,26 @@
+# Paths are relative to this file. Copy to config.yaml for standalone private use.
+data_dir: data
+reports_dir: reports
+model: qwen3:8b
+analysis_language: ru
+num_ctx: 8192
+num_predict: 1800
+temperature: 0.1
+seed: 42
+request_timeout: 300
+session_minutes: 15
+gap_hours: 6
+overlap_messages: 2
+max_episode_bytes: 1800
+period: month
+# Only used for dates without UTC offsets; DST ambiguity is flagged.
+timezone: Europe/Kyiv
+mode: synthetic
+# Empty preserves automatic assignment for at most two distinct names.
+# For explicit mapping, list EVERY observed name and use ONLY P1/P2 targets.
+# Example (fictional):
+# sender_aliases:
+#   "Астра Вымышленная": P1
+#   "Астра Новое Имя": P1
+#   "Борей Вымышленный": P2
+sender_aliases: {}
